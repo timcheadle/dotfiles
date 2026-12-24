@@ -1,5 +1,5 @@
--- Catppuccin Mocha, to match the terminal
+-- Dracula, to match the terminal
 return {
-  { "catppuccin/nvim", name = "catppuccin", opts = { flavour = "mocha" } },
-  { "LazyVim/LazyVim", opts = { colorscheme = "catppuccin" } },
+  { "Mofiqul/dracula.nvim" },
+  { "LazyVim/LazyVim", opts = { colorscheme = "dracula" } },
 }

@@ -1,5 +1,5 @@
 {
-  "name": "Dark ANSI (darker messages)",
+  "name": "Dark ANSI (grey messages)",
   "base": "dark-ansi",
   "overrides": {
     "userMessageBackground": "ansi:black",

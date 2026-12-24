@@ -27,7 +27,7 @@ Only general preferences go here. Project-specific notes belong in that project'
 
 ## Theme
 
-[`dot_claude/themes/dark-ansi.json`](../dot_claude/themes/dark-ansi.json): built-in **Dark mode (ANSI colors only)**, with your messages on the terminal's darkest grey (`ansi:black`) instead of a light grey. Pick it with `/theme`.
+[`dot_claude/themes/dark-ansi.json`](../dot_claude/themes/dark-ansi.json): built-in **Dark mode (ANSI colors only)**, with your messages on the terminal's black (`ansi:black`). Ghostty sets black to `#44475a` (Dracula's "current line" grey), because Dracula's own black is almost the background and prompts didn't stand out. Pick it with `/theme`.
 
 How Claude Code themes work:
 

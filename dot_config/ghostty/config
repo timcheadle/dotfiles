@@ -1,16 +1,15 @@
 # Ghostty terminal. All options: ghostty +show-config --default --docs
-theme = Catppuccin Mocha
+theme = Dracula
+# Black set to Dracula's "current line" grey, so Claude Code's prompt background stands out
+# (Dracula's own black, #21222c, is almost the background)
+palette = 0=#44475a
 
 # Font: JetBrains Mono (built into Ghostty), with ligatures off so != stays two characters
 font-feature = -calt
 font-feature = -liga
 font-feature = -dlig
 
-# Window: a little breathing room, subtly see-through with blur
+# Window: a little breathing room. Solid, no blur: blur made the screen flicker.
 window-padding-x = 10
 window-padding-y = 8
 window-padding-balance = true
-background-opacity = 0.95
-background-blur = 20
-# Coloured backgrounds (diffs, tmux bar) are see-through too
-background-opacity-cells = true

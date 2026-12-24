@@ -4,15 +4,14 @@ Config: [`dot_config/ghostty/config`](../dot_config/ghostty/config). Reload with
 
 | Setting | Value | Why |
 |---|---|---|
-| `theme` | Catppuccin Mocha | Built in; see [theme.md](theme.md) |
+| `theme` | Dracula | Built in; see [theme.md](theme.md) |
+| `palette = 0` | `#44475a` | Black set to Dracula's "current line" grey, so Claude Code prompts stand out; Dracula's own black is almost the background |
 | Font | JetBrains Mono (built in), ligatures off | `!=` and `=>` stay as typed |
 | `window-padding-x` / `-y` | 10 / 8, balanced | A little breathing room around text |
-| `background-opacity` | 0.95 | Subtly see-through |
-| `background-blur` | 20 | Soft blur behind the window |
-| `background-opacity-cells` | true | Coloured backgrounds (diff lines, tmux bar) are see-through too, so they match |
+| Transparency and blur | Off (default) | Blur made the screen flicker |
 
 ## Notes
 
 - Comments must be on their own line; `key = value  # comment` is an error.
-- Some changes (like opacity) may only show in a new window.
+- Some changes may only show in a new window.
 - brew needs Ghostty to have **App Management** permission (System Settings → Privacy & Security) to update or adopt apps.

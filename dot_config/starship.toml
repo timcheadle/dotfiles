@@ -3,17 +3,17 @@
 "$schema" = "https://starship.rs/config-schema.json"
 
 add_newline = true
-palette = "catppuccin-mocha"
+palette = "dracula"
 format = "$time$directory$git_branch$git_status$cmd_duration$line_break$character"
 
 [time]
 disabled = false
-style = "overlay1"
+style = "comment"
 format = "[$time]($style) "
 time_format = "%H:%M"
 
 [directory]
-style = "bold teal"
+style = "bold cyan"
 truncation_length = 4
 truncate_to_repo = false
 
@@ -23,7 +23,7 @@ min_time = 2_000  # only show for commands that take 2s or more
 format = "took [$duration]($style) "
 
 [git_branch]
-style = "bold mauve"
+style = "bold purple"
 
 [git_status]
 style = "red"
@@ -33,15 +33,15 @@ style = "red"
 success_symbol = "[❯](bold green)"
 error_symbol = "[❯](bold red)"
 
-# Catppuccin Mocha: https://catppuccin.com/palette
-[palettes.catppuccin-mocha]
-base = "#1e1e2e"
-text = "#cdd6f4"
-overlay1 = "#7f849c"
-red = "#f38ba8"
-peach = "#fab387"
-yellow = "#f9e2af"
-green = "#a6e3a1"
-teal = "#94e2d5"
-blue = "#89b4fa"
-mauve = "#cba6f7"
+# Dracula: https://draculatheme.com/contribute#color-palette
+[palettes.dracula]
+bg = "#282a36"
+fg = "#f8f8f2"
+comment = "#6272a4"
+red = "#ff5555"
+orange = "#ffb86c"
+yellow = "#f1fa8c"
+green = "#50fa7b"
+cyan = "#8be9fd"
+purple = "#bd93f9"
+pink = "#ff79c6"

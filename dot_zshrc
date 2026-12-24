@@ -25,13 +25,13 @@ export CLICOLOR=1
 alias grep='grep --color=auto'
 
 # Tools
-# fzf colours: Catppuccin Mocha (https://github.com/catppuccin/fzf)
+# fzf colours: Dracula (https://draculatheme.com/fzf)
 export FZF_DEFAULT_OPTS="
-  --color=fg:#cdd6f4,bg:#1e1e2e,hl:#f38ba8
-  --color=fg+:#cdd6f4,bg+:#313244,hl+:#f38ba8
-  --color=border:#313244,header:#f38ba8,gutter:#1e1e2e
-  --color=spinner:#f5e0dc,info:#cba6f7
-  --color=pointer:#f5e0dc,marker:#b4befe,prompt:#cba6f7"
+  --color=fg:#f8f8f2,bg:#282a36,hl:#bd93f9
+  --color=fg+:#f8f8f2,bg+:#44475a,hl+:#bd93f9
+  --color=border:#44475a,header:#6272a4,gutter:#282a36
+  --color=spinner:#ffb86c,info:#ffb86c
+  --color=pointer:#ff79c6,marker:#ff79c6,prompt:#50fa7b"
 eval "$(fzf --zsh)"
 eval "$(zoxide init zsh)"
 eval "$(starship init zsh)"
