@@ -4,7 +4,7 @@ Settings: [`dot_claude/settings.json`](../dot_claude/settings.json), linked as `
 
 | Setting | Value | Why |
 |---|---|---|
-| `model` | `opus` | The most capable model |
+| `model` | `claude-opus-5-6` | The newest Opus. Pinned because `opus` still meant 5.5 in Dec 2026; change it with `/model` |
 | `alwaysThinkingEnabled` | true | Better results on harder tasks |
 | `tui` | `fullscreen` | Smooth, flicker-free display; scroll inside Claude |
 | `theme` | `custom:dark-ansi` | See below |
