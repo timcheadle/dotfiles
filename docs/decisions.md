@@ -32,7 +32,8 @@ Why things are the way they are. Details of each setup live in the other docs.
 |---|---|
 | Plain zsh, no oh-my-zsh | Faster and easier to understand; only the needed bits. |
 | Plugins via brew, no plugin manager | Only one real plugin (autosuggestions); one `brew upgrade` updates everything. Switch to antidote if the list grows past ~5. |
-| starship, two-line prompt | Time, folder, branch + status, duration. Only listed modules are shown, so it stays fast (~35ms). |
+| starship, two-line prompt | Folder, branch + status on the left; duration and time on the right. Only listed modules are shown, so it stays fast (~35ms). |
+| Prompt folder and branch in solid arrow blocks | Inspired by the screenshot in the `mitchellh/nixos-config` README. Kept from before: git status, short time, and a separate line for typing. |
 | `❯` turns red on failure, no exit code shown | Subtle is enough. |
 | Per-tab history | Each tab keeps its own history until it closes; commands are still saved right away. |
 | No syntax highlighting while typing | Colouring commands as you type is distracting. |
@@ -78,6 +79,7 @@ Why things are the way they are. Details of each setup live in the other docs.
 | Few, guessable keys (`\|`, `-`, arrows, `z`, `c`, `x`) and the mouse on | Easier to build muscle memory. The status bar shows when the prefix is active. |
 | No `Ctrl-1`..`9` window switching | macOS uses those keys for desktops. |
 | No plugin manager | The config is small; colours are set directly. |
+| Status bar shows only session, windows, and the machine name over SSH | Those are the only things worth acting on. The time is in the prompt and the Mac menu bar. Tried IP, disk, load and memory in Dec 2026: too much. |
 
 ## Neovim
 

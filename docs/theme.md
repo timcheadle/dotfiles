@@ -4,17 +4,17 @@ Used everywhere. Ghostty's built-in `Dracula` theme; palette: https://draculathe
 
 | Name | Hex | Used for |
 |---|---|---|
-| background | `#282a36` | Background, fzf background |
+| background | `#282a36` | Background, fzf background, tmux window boxes, text on the prompt's branch block |
 | dark | `#21222c` | tmux status bar |
-| current line | `#44475a` | Claude Code prompt background (Ghostty's black), fzf selected line, tmux borders, messages and selection |
-| comment | `#6272a4` | Prompt time, tmux clock, fzf header |
+| current line | `#44475a` | Prompt folder block, Claude Code prompt background (Ghostty's black), fzf selected line, tmux borders, messages and selection |
+| comment | `#6272a4` | Prompt time, tmux machine name (over SSH), fzf header |
 | foreground | `#f8f8f2` | Main text |
 | red | `#ff5555` | Errors, git status markers, removed lines |
 | orange | `#ffb86c` | tmux current window, fzf info |
-| yellow | `#ffcb6b` | Command duration, tmux prefix waiting. Taken from Dracula+: warmer than Dracula's lemon `#f1fa8c`. Set in Ghostty (colours 3 and 11) and Neovim. |
+| yellow | `#ffcb6b` | tmux prefix waiting. Taken from Dracula+: warmer than Dracula's lemon `#f1fa8c`. Set in Ghostty (colours 3 and 11) and Neovim. |
 | green | `#50fa7b` | Prompt `❯` (success), added lines, fzf prompt |
-| cyan | `#8be9fd` | Prompt folder |
-| purple | `#bd93f9` | Git branch, tmux session name, fzf matches |
+| cyan | `#8be9fd` | Only where tools' own Dracula themes use it |
+| purple | `#bd93f9` | Prompt branch block and command time, tmux session name, fzf matches |
 | pink | `#ff79c6` | fzf pointer |
 
 ## Font

@@ -45,16 +45,17 @@ uv replaces pip, venv, pyenv, pipx and poetry.
 Config: [`dot_config/starship.toml`](../dot_config/starship.toml).
 
 ```
-12:00 ~/src/dotfiles on  revamp [!?] took 12s
+ ~/src/dotfiles ▶ main ▶ [!?]                10.2s ❮ 12:00
 ❯
 ```
 
 | Part | Notes |
 |---|---|
-| Time | 24-hour, when the prompt was drawn |
-| Folder | Up to 4 levels deep |
-| Branch + status | Markers like `!` changed, `?` untracked, `⇡` ahead |
-| `took 12s` | Only appears for commands that take 2s or more |
+| Folder | Grey block, up to 4 levels deep |
+| Branch | Purple block, only in a git repo |
+| Git status | Red markers like `!` changed, `?` untracked, `⇡` ahead |
+| `10.2s` | Far right, purple; how long the last command took (`2m5s` from a minute up). Hidden under 0.1s. Worked out in `dot_zshrc`, since starship can't show decimals |
+| Time | Far right, grey, 24-hour, when the prompt was drawn |
 | `❯` | Green after success, red after failure |
 
 Only these parts are shown, so the prompt stays fast (about 35ms). Language versions and cloud info are off on purpose. Run `starship timings` to see what's slow.

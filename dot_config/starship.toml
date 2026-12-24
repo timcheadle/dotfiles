@@ -4,26 +4,35 @@
 
 add_newline = true
 palette = "dracula"
-format = "$time$directory$git_branch$git_status$cmd_duration$line_break$character"
+# \ue0b0 is the solid arrow that ends a block, \ue0b3 the thin one on the right.
+# prev_bg is the colour of the block before it, so the arrow fits with or without git.
+format = "$directory$git_branch[\ue0b0](fg:prev_bg) $git_status$fill${env_var.PROMPT_CMD_TIME}$time$line_break$character"
+
+[directory]
+style = "fg:fg bg:line"
+format = "[ $path ]($style)[$read_only]($read_only_style)"
+read_only_style = "fg:red bg:line"
+truncation_length = 4
+truncate_to_repo = false
+
+[git_branch]
+style = "fg:bg bg:purple"
+format = "[\ue0b0](fg:prev_bg bg:purple)[ $symbol$branch(:$remote_branch) ]($style)"
+
+# Pushes what follows to the right edge
+[fill]
+symbol = " "
+
+# How long the last command took; set in ~/.zshrc because cmd_duration can't show 10.2s
+[env_var.PROMPT_CMD_TIME]
+style = "purple"
+format = "[$env_value \ue0b3 ]($style)"
 
 [time]
 disabled = false
 style = "comment"
-format = "[$time]($style) "
+format = "[$time]($style)"
 time_format = "%H:%M"
-
-[directory]
-style = "bold cyan"
-truncation_length = 4
-truncate_to_repo = false
-
-[cmd_duration]
-style = "yellow"
-min_time = 2_000  # only show for commands that take 2s or more
-format = "took [$duration]($style) "
-
-[git_branch]
-style = "bold purple"
 
 [git_status]
 style = "red"
@@ -36,6 +45,7 @@ error_symbol = "[❯](bold red)"
 # Dracula: https://draculatheme.com/contribute#color-palette
 [palettes.dracula]
 bg = "#282a36"
+line = "#44475a"  # Dracula calls it "current line"
 fg = "#f8f8f2"
 comment = "#6272a4"
 red = "#ff5555"

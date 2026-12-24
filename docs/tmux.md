@@ -42,6 +42,18 @@ New panes and windows open in the current folder.
 
 On: click a pane to select it, click a window name in the status bar to switch, drag a border to resize, scroll to see history.
 
+## Status bar
+
+```
+ main  1 zsh  2 nvim                                   kubetops
+```
+
+| Part | Notes |
+|---|---|
+| Session name | Purple; yellow while tmux waits for a key after `Ctrl-b` |
+| Windows | Small boxes; the current one is orange |
+| Machine name | Far right, only when connected over SSH |
+
 ## Other settings
 
 | Setting | Why |

@@ -35,6 +35,20 @@ export FZF_DEFAULT_OPTS="
 eval "$(fzf --zsh)"
 eval "$(zoxide init zsh)"
 eval "$(starship init zsh)"
+# Command time for the prompt, like 0.1s, 10.2s or 2m5s (starship can't do decimals).
+# Must come after starship init, which sets STARSHIP_DURATION in milliseconds.
+_prompt_cmd_time() {
+  local -i ms=${STARSHIP_DURATION:-0}
+  local -i tenths=$(( ms / 100 ))
+  if (( ms < 100 )); then
+    unset PROMPT_CMD_TIME  # hide for instant commands
+  elif (( tenths < 600 )); then
+    export PROMPT_CMD_TIME="$(( tenths / 10 )).$(( tenths % 10 ))s"
+  else
+    export PROMPT_CMD_TIME="$(( ms / 60000 ))m$(( ms / 1000 % 60 ))s"
+  fi
+}
+precmd_functions+=(_prompt_cmd_time)
 eval "$(mise activate zsh)"
 
 source ~/.config/zsh/aliases.zsh
