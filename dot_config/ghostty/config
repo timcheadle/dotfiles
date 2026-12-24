@@ -3,6 +3,9 @@ theme = Dracula
 # Black set to Dracula's "current line" grey, so Claude Code's prompt background stands out
 # (Dracula's own black, #21222c, is almost the background)
 palette = 0=#44475a
+# Yellow from Dracula+ (warmer, more orange) instead of Dracula's lemon yellow
+palette = 3=#ffcb6b
+palette = 11=#ffcb6b
 
 # Font: JetBrains Mono (built into Ghostty), with ligatures off so != stays two characters
 font-feature = -calt

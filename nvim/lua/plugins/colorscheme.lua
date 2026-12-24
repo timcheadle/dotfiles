@@ -1,5 +1,5 @@
--- Dracula, to match the terminal
+-- Dracula, to match the terminal, with Dracula+'s warmer yellow
 return {
-  { "Mofiqul/dracula.nvim" },
+  { "Mofiqul/dracula.nvim", opts = { colors = { yellow = "#ffcb6b" } } },
   { "LazyVim/LazyVim", opts = { colorscheme = "dracula" } },
 }

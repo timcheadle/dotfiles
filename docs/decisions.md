@@ -45,7 +45,7 @@ Why things are the way they are. Details of each setup live in the other docs.
 
 | Decision | Why |
 |---|---|
-| Dracula everywhere | Trying standard Dracula in Dec 2026. Before that: Dracula+ (liked for its higher contrast), and Tokyo Night before that. Set in each tool; anything using the terminal's 16 colours follows automatically. See [theme.md](theme.md). |
+| Dracula everywhere | Trying standard Dracula in Dec 2026. Yellow is taken from Dracula+ (`#ffcb6b`): it's warmer, where Dracula's is a lemon yellow. Before that: Dracula+ (liked for its higher contrast), and Tokyo Night before that. Set in each tool; anything using the terminal's 16 colours follows automatically. See [theme.md](theme.md). |
 | JetBrains Mono, ligatures off | Clear letterforms and comfortable line height; operators like `!=` stay as typed. Built into Ghostty, so nothing to install. |
 | Ghostty as the terminal | Modern and fast, with the theme and icons built in. |
 | Ghostty: solid window, no blur, extra padding | Background blur made the screen flicker, so the window is solid. Padding gives a little breathing room. |
